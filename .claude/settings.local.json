@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(pip search:*)",
+      "Bash(pip --version)",
+      "Bash(py -3.12 -m pip install -r requirements.txt)",
+      "Bash(py -3.12 -m pip install opencv-python numpy librosa moviepy lxml scipy matplotlib pydub mediapipe)",
+      "Bash(py:*)",
+      "Bash(dir)",
+      "Bash(dir:*)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
